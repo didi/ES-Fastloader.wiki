@@ -14,4 +14,4 @@
 * Reboot online ES indices to active new data and provide services.
 
 # Architecture Diagram
-![](https://raw.githubusercontent.com/wiki/didi/ES-Fastloader/es_fastload.png)
+![](imgs/es_fastload.png)
