@@ -14,4 +14,4 @@
 * Reboot online ES indices to active new data and provide services.
 
 # Architecture Diagram
-[](imgs/es_fastload.png)
+[xxx](imgs/es_fastload.png)
